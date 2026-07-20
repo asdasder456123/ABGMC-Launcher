@@ -1,0 +1,13 @@
+# required for building jre_lwjgl3glfw with Java 8 while using plugins in app_pojavlauncher that require Java 11
+org.gradle.configureondemand=true
+
+android.useAndroidX=true
+android.bundle.language.enableSplit=false
+# Increase Gradle daemon RAM allocation
+org.gradle.jvmargs=-Xmx4096M
+android.nonTransitiveRClass=false
+android.nonFinalResIds=false
+
+# Java toolchains for Termux
+org.gradle.java.installations.auto-detect=true
+org.gradle.java.installations.paths=/data/data/com.termux/files/usr/lib/jvm/java-17-openjdk,/data/data/com.termux/files/usr/lib/jvm/java-21-openjdk

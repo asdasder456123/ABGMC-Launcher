@@ -1,0 +1,2 @@
+export NDK_HOST_ARCH=x86_64
+export HOST_ARCH=x86_64
