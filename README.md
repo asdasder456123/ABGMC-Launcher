@@ -1,15 +1,13 @@
 # ABGMC-Launcher
 
-🚧 Work in Progress
+An unfinished open-source Minecraft launcher project.
 
-Open-source Minecraft Launcher project.
-The project is currently incomplete and under active development.
+## Owner
+
+**ABG** — Original creator and owner of this project.
 
 ## License
 
-MIT License.
-See [LICENSE](LICENSE).
+MIT License — see [LICENSE](LICENSE).
 
-## Credits
-
-ABGMC-Launcher is an independent project.
+You are free to use, modify, copy, fork, and build upon this project.
